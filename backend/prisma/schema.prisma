@@ -1,0 +1,32 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+  //I added 
+  runtime = "workerd"
+}
+
+datasource db {
+  provider = "postgresql"
+  // url      = env("DATABASE_URL")
+}
+
+model User{
+  id String @id @default(uuid())
+  email String @unique
+  name String?
+  password String
+   blogs Blog[]
+}
+model Blog{
+  id String @id @default(uuid())//uuid,ulid are unque ways to store id without collision
+  title String
+  content String
+  published Boolean @default(false)
+   author User @relation(fields:[authorId],references:[id])
+  authorId String
+}

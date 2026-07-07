@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "blogapp-backend",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-06-10",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "vars": {
+    // "DATABASE_URL":"prisma+postgres://accelerate.prisma-data.net/?api_key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqd3RfaWQiOjEsInNlY3VyZV9rZXkiOiJza192QkJlWjFtai1yOUt4LWNmX2h6OFkiLCJhcGlfa2V5IjoiMDFLVFFXTkg2TUJOTVA3UjBQWlFKMlZHNFYiLCJ0ZW5hbnRfaWQiOiJkMmZiOWExMTgyNGQyNjhjYzNiMjY2NDQ1YmZlYTVhY2YxNzU1MDllNDg0MWIwYjVjMmU5YzE4OTgzYzM1NTFjIiwiaW50ZXJuYWxfc2VjcmV0IjoiZWYxMzc2MjYtMjJlYy00MTNhLWFhYWQtM2MzMGNhZGVjZWY5In0.y4-mVK1mXDvbayDJ1wkpfr6YTxUqYRWkLjBAwsjO-NA"
+    "JWT_TOKEN":"MOHANSUDDULA"
+  }
+  
+}
