@@ -34,7 +34,7 @@ type SignupInput=z.infer<typeof signupInput>
             localStorage.setItem("authorId",userId);
             navigate("/blogs");
 
-        }catch(error){
+        }catch(error:any){
               alert(error.response.data.message);
         }
         
