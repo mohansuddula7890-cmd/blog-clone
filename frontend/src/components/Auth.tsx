@@ -34,8 +34,8 @@ type SignupInput=z.infer<typeof signupInput>
             localStorage.setItem("authorId",userId);
             navigate("/blogs");
 
-        }catch(e){
-            
+        }catch(error){
+              alert(error.response.data.message);
         }
         
         
@@ -78,7 +78,7 @@ type SignupInput=z.infer<typeof signupInput>
 
                     }}/>
                     
-                        <button  onClick={sendRequest} type="button" className="w-full  mt-8 p-2 rounded-lg  text-white bg-black">{type=="signup"?"signup":"signin"}</button>
+                        <button  onClick={sendRequest} type="button" className="w-full  mt-8 p-2 rounded-lg bg-gray-500 text-black hover:bg-gray-400">{type=="signup"?"signup":"signin"}</button>
                     
                 </div>
             </div>

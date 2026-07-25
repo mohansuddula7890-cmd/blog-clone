@@ -22,6 +22,31 @@ userRouter.post("/signup", async (c)=>{
         accelerateUrl:c.env.DATABASE_URL,
     }).$extends(withAccelerate())
     const body=await c.req.json();
+    const existingUser = await prisma.user.findUnique({
+
+  where: {
+
+    email: body.email,
+
+  },
+
+});
+
+if (existingUser) {
+
+  return c.json(
+
+    {
+
+      message: "User already exists",
+
+    },
+
+    409
+
+  );
+
+}
     const user=await prisma.user.create({
         data:{
             name:body.name,

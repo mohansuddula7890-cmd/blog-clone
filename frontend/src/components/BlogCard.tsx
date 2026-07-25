@@ -7,7 +7,7 @@ interface BlogCardProps{
     publishedDate:string
 }
 export const BlogCard=({publishedDate,content,title,authorName}:BlogCardProps)=>{
-    return<div className="w-screen-md p-4 border-b border-slate-200 pb-4 cursor-pointer ">
+    return<div className="w-full p-4 border-b border-slate-200 pb-4 cursor-pointer ">
         <div className="flex">
             <Avatar name={authorName}/>
             <div className="font-extralight pl-2 text-sm flex justify-center flex-col">{authorName}</div>

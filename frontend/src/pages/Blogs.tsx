@@ -25,10 +25,10 @@ export const Blogs=()=>{
         
             
         {blogs.map(blog=>
-        <div>
+        <div className="">
         <button type="submit" onClick={ ()=>{
             navigate((`/blog/${blog.id}`))}
-            }>
+            } className="w-full ">
             <BlogCard 
             content={blog.content} 
             authorName={blog.author.name||"Anonymus"}
